@@ -12,3 +12,7 @@
 <p align="center">
   <sub>Earlier &amp; side builds: <a href="https://github.com/OasisViridis/IdlerDream">IdlerDream</a> (archived) &nbsp;/&nbsp; <a href="https://github.com/OasisViridis/BagItUp">BagItUp</a> &nbsp;/&nbsp; <a href="https://github.com/OasisViridis/linshe-marketplace-miniapp">Linshe Miniapp</a> &nbsp;—&nbsp; <a href="https://github.com/OasisViridis?tab=repositories">All repositories</a></sub>
 </p>
+
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0" /></a>
+</p>
