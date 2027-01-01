@@ -28,34 +28,34 @@
   <!-- Left 60%: Sculptural Monthly Columns -->
   <g>
     <g>
-      <text x="75" y="245" text-anchor="middle" class="mono" font-size="11" fill="#727885">150</text>
-      <rect x="48" y="253" width="54" height="23" rx="9" fill="#252C3B"/>
-      <text x="75" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Jul</text>
+      <text x="75" y="224" text-anchor="middle" class="mono" font-size="11" fill="#727885">381</text>
+      <rect x="48" y="232" width="54" height="44" rx="9" fill="#252C3B"/>
+      <text x="75" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Aug</text>
     </g>
     <g>
-      <text x="153" y="224" text-anchor="middle" class="mono" font-size="11" fill="#727885">381</text>
-      <rect x="126" y="232" width="54" height="44" rx="9" fill="#252C3B"/>
-      <text x="153" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Aug</text>
+      <text x="153" y="256" text-anchor="middle" class="mono" font-size="11" fill="#727885">59</text>
+      <rect x="126" y="264" width="54" height="12" rx="9" fill="#252C3B"/>
+      <text x="153" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Sep</text>
     </g>
     <g>
-      <text x="231" y="256" text-anchor="middle" class="mono" font-size="11" fill="#727885">59</text>
-      <rect x="204" y="264" width="54" height="12" rx="9" fill="#252C3B"/>
-      <text x="231" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Sep</text>
+      <text x="231" y="164" text-anchor="middle" class="mono" font-size="11" fill="#6B5B78">1,343</text>
+      <rect x="204" y="172" width="54" height="104" rx="9" fill="#B4A6BF"/>
+      <text x="231" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#6B5B78">Oct</text>
     </g>
     <g>
-      <text x="309" y="164" text-anchor="middle" class="mono" font-size="11" fill="#6B5B78">1,343</text>
-      <rect x="282" y="172" width="54" height="104" rx="9" fill="#B4A6BF"/>
-      <text x="309" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#6B5B78">Oct</text>
+      <text x="309" y="241" text-anchor="middle" class="mono" font-size="11" fill="#727885">185</text>
+      <rect x="282" y="249" width="54" height="27" rx="9" fill="#252C3B"/>
+      <text x="309" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Nov</text>
     </g>
     <g>
-      <text x="387" y="241" text-anchor="middle" class="mono" font-size="11" fill="#727885">185</text>
-      <rect x="360" y="249" width="54" height="27" rx="9" fill="#252C3B"/>
-      <text x="387" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Nov</text>
+      <text x="387" y="234" text-anchor="middle" class="mono" font-size="11" fill="#727885">254</text>
+      <rect x="360" y="242" width="54" height="34" rx="9" fill="#252C3B"/>
+      <text x="387" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Dec</text>
     </g>
     <g>
-      <text x="465" y="234" text-anchor="middle" class="mono" font-size="11" fill="#727885">254</text>
-      <rect x="438" y="242" width="54" height="34" rx="9" fill="#252C3B"/>
-      <text x="465" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Dec</text>
+      <text x="465" y="264" text-anchor="middle" class="mono" font-size="11" fill="#727885">0</text>
+      <rect x="438" y="272" width="54" height="4" rx="9" fill="#252C3B"/>
+      <text x="465" y="299" text-anchor="middle" class="mono" font-size="11.5" fill="#727885">Jan</text>
     </g>
   </g>
 
@@ -93,5 +93,5 @@
       <text x="834" y="277" text-anchor="end" class="mono" font-size="12.5" fill="#1E2433">9.2%</text>
     </g>
   </g>
-  <text x="834" y="306" text-anchor="end" class="mono" font-size="10.5" fill="#727885">synced Dec 31, 2026</text>
+  <text x="834" y="306" text-anchor="end" class="mono" font-size="10.5" fill="#727885">synced Jan 1, 2027</text>
 </svg>
